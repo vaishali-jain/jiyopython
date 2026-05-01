@@ -1,12 +1,10 @@
-# jiyopython
+# HandsOnPython
 Demonstrate Python concepts through real time examples
 
 
-# 🌱 PyForPlanet – Learn Python with Real-Life Sustainable Examples
+# 🌱 HandsOnPython – Learn Python with Real-Life Sustainable Examples
 
 > Learn Python step-by-step using simple, real-world problems focused on sustainability, environment, and daily life 🌍
-
----
 
 ## 💡 Why this project?
 
@@ -17,8 +15,6 @@ Here you will:
 * Learn Python in **simple language**
 * Build **real-world projects**
 * Understand how coding can help **reduce waste, save resources, and protect nature**
-
----
 
 ## 🚀 Who is this for?
 
@@ -47,7 +43,7 @@ Each concept is taught using **real-life eco examples**:
 ## 🛠️ Project Structure
 
 ```
-📦 PyForPlanet
+📦 HandsOnPython
  ┣ 📂 01_basics
  ┣ 📂 02_conditions
  ┣ 📂 03_loops
@@ -61,8 +57,6 @@ Each folder contains:
 * Simple explanation
 * Code examples
 * Real-life problem
-
----
 
 ## 🌿 Example: Waste Classifier
 
